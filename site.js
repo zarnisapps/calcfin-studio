@@ -63,7 +63,7 @@ function build(){
     h.appendChild(langSelect());document.body.prepend(h);}
   else{const slot=document.getElementById("langSlot");if(slot)slot.appendChild(langSelect());}
   const f=document.createElement("footer");f.className="site-footer";
-  f.innerHTML='<nav><a data-i18n="nAbout" href="about.html"></a><a data-i18n="nPriv" href="privacy.html"></a><a data-i18n="nCont" href="contact.html"></a><a href="#" data-ck></a></nav><p class="muted" data-i18n="disc"></p><p class="muted">© 2026 CalcFin Studio</p>';
+  f.innerHTML='<nav><a data-i18n="nGuide" href="guide-repay-abroad.html"></a><a data-i18n="nAbout" href="about.html"></a><a data-i18n="nPriv" href="privacy.html"></a><a data-i18n="nCont" href="contact.html"></a><a href="#" data-ck></a></nav><p class="muted" data-i18n="disc"></p><p class="muted">© 2026 CalcFin Studio</p>';
   f.querySelector("[data-ck]").addEventListener("click",e=>{e.preventDefault();banner();});
   document.body.appendChild(f);
   const q=new URLSearchParams(location.search).get("lang");
